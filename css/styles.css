@@ -187,6 +187,19 @@ h3 { margin: 0 0 .65rem; font-size: 1.08rem; }
 .now-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0; animation: pulse 2s ease-in-out infinite; }
 @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:.4; } }
 
+/* Respect reduced-motion preference: disable scroll-reveal transitions/transform
+   and the "now" status dot's pulse animation for users who request less motion. */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal .card-grid > *,
+  .reveal .pf-grid > * {
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .now-dot { animation: none; }
+}
+
 /* Poem cards */
 .poem-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
 .poem-card { padding: 1.75rem; }
