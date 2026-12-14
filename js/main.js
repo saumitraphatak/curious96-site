@@ -6,7 +6,11 @@ if (toggle && nav) {
     toggle.setAttribute('aria-expanded', String(isOpen));
   });
 }
-document.querySelectorAll('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
+
+document.querySelectorAll('[data-year]').forEach(el => {
+  el.textContent = new Date().getFullYear();
+});
+
 const current = location.pathname.split('/').pop() || 'index.html';
 document.querySelectorAll('.site-nav a').forEach(a => {
   if (a.getAttribute('href') === current) a.classList.add('active');
@@ -14,9 +18,40 @@ document.querySelectorAll('.site-nav a').forEach(a => {
 
 // Scroll reveal
 const revealObs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
-}, { threshold: 0.1 });
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      revealObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08 });
 document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+// Animated count-up for numeric stats (respects reduced motion)
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reducedMotion) {
+  const statObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      const target = parseInt(el.dataset.countTo || el.textContent, 10);
+      if (!Number.isFinite(target) || target <= 1) return;
+      const suffix = el.dataset.suffix || '';
+      const duration = 700;
+      const start = performance.now();
+      function step(now) {
+        const p = Math.min(1, (now - start) / duration);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = `${Math.round(target * eased)}${suffix}`;
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+      statObs.unobserve(el);
+    });
+  }, { threshold: 0.4 });
+
+  document.querySelectorAll('.stat-number[data-count-to]').forEach(el => statObs.observe(el));
+}
 
 // Poem language filter
 document.querySelectorAll('.filter-btn[data-lang]').forEach(btn => {

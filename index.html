@@ -25,7 +25,14 @@
 <meta name="twitter:description" content="Personal website of Saumitra Phatak, an AMO physicist and recent Purdue Ph.D. working on optical tweezers, single lithium and cesium atoms, laser cooling, and LiCs molecule assembly.">
 <meta name="twitter:image" content="https://www.curious96.com/assets/saumitra.jpg">
   <link rel="icon" href="favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css?v=20260908">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Noto+Serif+Devanagari:wght@400;500;600&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    .role-rotate{display:inline-block;min-height:1.1em;transition:opacity .28s ease,transform .28s ease}
+    .role-rotate.role-out{opacity:0;transform:translateY(-6px)}
+    .hero-roles{margin:1rem 0 0;font-size:clamp(1.1rem,1.8vw,1.5rem);color:var(--text)}
+    .hero-roles .label{display:block;margin-bottom:.1rem;color:var(--muted);font-family:"Space Grotesk",var(--font-body);font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.12em}
+  </style>
+  <link rel="stylesheet" href="css/styles.css?v=20261214">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,7 +65,7 @@
       <a href="teaching.html">Teaching</a>
       <a href="projects.html">Projects</a>
       <a href="writing.html">Writing</a>
-      
+      <a href="poetry.html">Poetry</a>
       <a href="cv.html">CV</a>
       <a href="contact.html">Contact</a>
     </nav>
@@ -67,148 +74,254 @@
   <main id="main">
     <section class="hero section-grid">
       <div class="hero-copy">
-        <p class="eyebrow">AMO physics · optical tweezers · quantum technology</p>
-        <h1>I build experiments and tools for controlling single atoms.</h1>
-        <p class="lead">I am Saumitra Phatak. I recently completed my Physics Ph.D. in Jonathan Hood's lab at Purdue University, where my research focused on cooling and imaging individual lithium-6 and cesium-133 atoms in optical tweezers, working toward the long-term goal of assembling strongly interacting LiCs molecules.</p>
+        <p class="eyebrow">Two Worlds · One Desk · AMO Physicist, Builder &amp; Poet</p>
+        <h1>I trap single atoms in light <span class="serif-italic">and write poems in three languages.</span></h1>
+        <p class="hero-roles"><span class="label">And between experiments, I am a</span><span class="role-rotate serif-italic" data-roles="physicist.|tool-builder.|trilingual poet.|bridge between two homes.">physicist.</span></p>
+        <p class="lead">I'm Saumitra Phatak — a Physics Ph.D. from Jonathan Hood's lab at Purdue University. By day, I cool and image individual lithium-6 and cesium-133 atoms in optical tweezers toward assembling polar LiCs molecules. By night, I build open-source physics tools and write essays and Hindi, Marathi, and English poetry about life between two homes.</p>
         <div class="hero-actions">
-          <a class="button primary" href="research.html">Explore research</a>
-          <a class="button" href="https://amotoolkit.com" target="_blank" rel="noopener">Visit AMO Toolkit</a>
+          <a class="button primary" href="research.html">Explore the lab</a>
+          <a class="button" href="#ecosystem">Four worlds</a>
+          <a class="button ghost" href="https://amotoolkit.com" target="_blank" rel="noopener">AMO Toolkit</a>
         </div>
         <div class="now-strip">
-          <span class="now-dot"></span>
-          <span>Ph.D. complete · Hood Lab, Purdue University · optical tweezers, LiCs molecules</span>
+          <span class="now-dot" aria-hidden="true"></span>
+          <span>Ph.D. complete (Jul 2026) · Hood Lab, Purdue · Optical tweezers &amp; LiCs molecules</span>
         </div>
       </div>
-      <aside class="hero-card glass-card">
+
+      <aside class="hero-stage-card" aria-label="Studio coordinates">
         <div class="hero-profile">
           <img src="assets/saumitra.jpg" alt="Saumitra Phatak at the Golden Gate Bridge" class="profile-photo" width="72" height="72">
           <div class="profile-meta">
             <strong>Saumitra Phatak</strong>
-            <span>Purdue University · Hood Lab</span>
+            <span>Mumbai → West Lafayette → Beyond</span>
           </div>
         </div>
-        <p class="eyebrow">Current coordinates</p>
-        <h2>Single atoms, useful tools, human notes.</h2>
+
+        <div class="desk-emblem" aria-hidden="true">
+          <span class="emblem-ring r1"></span>
+          <span class="emblem-ring r2"></span>
+          <span class="emblem-ring r3"></span>
+          <div class="emblem-atoms">
+            <span class="atom-dot atom-li"></span>
+            <span class="atom-bond"></span>
+            <span class="atom-dot atom-cs"></span>
+          </div>
+          <span class="emblem-caption">⁶Li · ¹³³Cs ↔ सियाही</span>
+        </div>
+
         <div class="coordinate-list">
           <a class="coordinate-item" href="research.html">
             <span>01</span>
-            <strong>Research</strong>
-            <em>Li/Cs tweezers, laser cooling, LiCs molecules</em>
+            <strong>The Quantum Lab</strong>
+            <em>Optical tweezers, laser cooling, LiCs</em>
+            <b class="coord-arrow">→</b>
           </a>
           <a class="coordinate-item" href="https://amotoolkit.com" target="_blank" rel="noopener">
             <span>02</span>
-            <strong>Tools</strong>
-            <em>AMO Toolkit, calculators, references</em>
+            <strong>The Workbench</strong>
+            <em>AMO Toolkit · 14 live physics calculators</em>
+            <b class="coord-arrow">↗</b>
           </a>
           <a class="coordinate-item" href="writing.html">
             <span>03</span>
-            <strong>Writing</strong>
-            <em>Essays, poetry, language, graduate life</em>
+            <strong>The Writing Desk</strong>
+            <em>13 essays, memoir book &amp; 107 poems</em>
+            <b class="coord-arrow">→</b>
           </a>
         </div>
+
+        <button class="desk-flip-btn" type="button" data-world-switch aria-pressed="false">
+          <span>Switch studio atmosphere</span>
+          <span>Lab Bench ↔ Writing Desk</span>
+        </button>
       </aside>
     </section>
 
-    <section class="section reveal">
+    <section class="section reveal" aria-label="Highlights in numbers">
       <div class="stat-strip">
-        <div class="stat-item"><span class="stat-number">4</span><span class="stat-label">Publications</span></div>
-        <div class="stat-item"><span class="stat-number">14</span><span class="stat-label">AMO Toolkit calculators</span></div>
-        <div class="stat-item"><span class="stat-number">108</span><span class="stat-label">Poems</span></div>
-        <div class="stat-item"><span class="stat-number">12</span><span class="stat-label">Essays</span></div>
-        <div class="stat-item"><span class="stat-number">4</span><span class="stat-label">Open-source projects</span></div>
+        <div class="stat-item"><span class="stat-number" data-count-to="4">4</span><span class="stat-label">Publications</span></div>
+        <div class="stat-item"><span class="stat-number" data-count-to="14">14</span><span class="stat-label">AMO calculators</span></div>
+        <div class="stat-item"><span class="stat-number" data-count-to="107">107</span><span class="stat-label">Poems + audiobook</span></div>
+        <div class="stat-item"><span class="stat-number" data-count-to="13">13</span><span class="stat-label">Essays + memoir</span></div>
+        <div class="stat-item"><span class="stat-number" data-count-to="4">4</span><span class="stat-label">Live web projects</span></div>
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section reveal" id="two-worlds">
       <div class="section-head">
-        <p class="eyebrow">Updates</p>
-        <h2>Recent milestones</h2>
+        <div>
+          <p class="eyebrow">Chapter I · Duality</p>
+          <h2>Precision on the optical table. <span class="serif-italic">Honesty on the page.</span></h2>
+        </div>
       </div>
-      <ul class="news-list">
-        <li class="news-item"><span class="news-date">Jul 2026</span><span>Successfully defended Ph.D. thesis, <em>Cooling Lithium and Cesium Single Atoms in Optical Tweezers</em>.</span></li>
-        <li class="news-item"><span class="news-date">2026</span><span>Thesis published on Purdue Hammer.</span></li>
-        <li class="news-item"><span class="news-date">2025</span><span>Co-first author on &ldquo;Narrow-Line Electric Quadrupole Cooling and Background-Free Imaging of a Single Cs Atom,&rdquo; published in <em>Physical Review A</em>.</span></li>
-        <li class="news-item"><span class="news-date">2024</span><span>Awarded the Bilsland Dissertation Fellowship at Purdue for research excellence in AMO physics.</span></li>
-        <li class="news-item"><span class="news-date">2024</span><span>&ldquo;Generalized theory for optical cooling of a trapped atom with spin&rdquo; published in <em>Physical Review A</em>.</span></li>
-        <li class="news-item"><span class="news-date">2024</span><span>Received a PGSG Travel Grant for conference presentation.</span></li>
-        <li class="news-item"><span class="news-date">2023</span><span>Delivered an eight-lecture AMO physics mini-course for University of Mumbai M.Sc. students.</span></li>
-        <li class="news-item"><span class="news-date">2023</span><span>&ldquo;Imaging a 6Li Atom in an Optical Tweezer 2000 Times with &Lambda;-Enhanced Gray Molasses&rdquo; published in <em>Physical Review Letters</em>.</span></li>
-      </ul>
+
+      <div class="two-worlds-grid">
+        <article class="world-card world-card-lab" data-hover-world="lab">
+          <span class="tag">World 01 · Lab Bench</span>
+          <h3>Holding single atoms still with laser light</h3>
+          <p>Experimental and theoretical AMO physics aimed at cooling, imaging, and assembling polar molecules one atom at a time.</p>
+          <ul class="world-highlights">
+            <li><strong>Lithium-6 (PRL 2023):</strong> 2,000 consecutive single-atom images with 99.950% per-image survival via Λ-enhanced gray molasses.</li>
+            <li><strong>Unified Cooling Theory (PRA 2024):</strong> Lindblad master-equation model bridging polarization-gradient, EIT, Λ-GM, and sideband cooling.</li>
+            <li><strong>Cesium-133 (PRA 2025):</strong> 685 nm electric-quadrupole cooling with vortex light and background-free 852 nm imaging.</li>
+          </ul>
+          <div class="world-card-actions">
+            <a class="button primary" href="research.html">Read research</a>
+            <a class="button" href="publications.html">Publications</a>
+          </div>
+        </article>
+
+        <article class="world-card world-card-desk" data-hover-world="desk">
+          <span class="tag">World 02 · Writing Desk</span>
+          <h3>Keeping a notebook across languages &amp; continents</h3>
+          <p>Essays, a full memoir book, and a trilingual poetry collection — now paired with audio narrations so readers can also listen.</p>
+          <ul class="world-highlights">
+            <li><strong>Siyahi (सियाही):</strong> 107 original poems in Hindi, Marathi, and English, complete with a 57-minute cover-to-cover audiobook.</li>
+            <li><strong>Curious Writings:</strong> 13 essays and the book <em>The Distance Between Two Homes</em> — with narration in a cloned author voice.</li>
+            <li><strong>Teaching &amp; Outreach:</strong> An 8-lecture AMO mini-course for University of Mumbai M.Sc. students and open life-skill guides.</li>
+          </ul>
+          <div class="world-card-actions">
+            <a class="button primary" href="writing.html">Explore essays</a>
+            <a class="button" href="poetry.html">Read poetry</a>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section reveal" id="ecosystem">
       <div class="section-head">
-        <p class="eyebrow">What I work on</p>
-        <h2>Single-particle control for quantum science</h2>
+        <div>
+          <p class="eyebrow">Chapter II · The Ecosystem</p>
+          <h2>Four living projects built from scratch</h2>
+        </div>
+        <a class="button" href="projects.html">All projects</a>
       </div>
-      <div class="card-grid three">
-        <a class="project-card" href="research.html#lithium">
-          <span class="tag">Lithium</span>
-          <h3>Record-survival single-atom imaging</h3>
-          <p>2000 consecutive images of a single 6Li atom using D1 Λ-enhanced gray molasses, with 99.950% per-image survival.</p>
+
+      <div class="bento-grid">
+        <a class="bento-card span-7" href="https://amotoolkit.com" target="_blank" rel="noopener" data-hover-world="lab">
+          <span class="tag">Physics Software · amotoolkit.com</span>
+          <h3>AMO Toolkit</h3>
+          <p>14 interactive calculators and live references built for atomic-physics experimentalists — atom library, laser-cooling guides, optical tweezer &amp; imaging calculators, TOF analysis, Rydberg physics, and neutral-atom quantum computing explainers.</p>
+          <div class="bento-footer">
+            <span class="bento-meta">Pure static HTML/CSS/JS · Open source</span>
+            <span>Open AMO Toolkit ↗</span>
+          </div>
         </a>
-        <a class="project-card" href="research.html#theory">
-          <span class="tag">Theory</span>
-          <h3>Unified trapped-atom cooling framework</h3>
-          <p>A Lindblad master-equation model tying together polarization-gradient, gray-molasses, EIT, Λ-GM, and sideband cooling.</p>
+
+        <a class="bento-card span-5" href="https://saumitraphatak.github.io/siyahi-poetry/" target="_blank" rel="noopener" data-hover-world="desk">
+          <span class="tag">Poetry &amp; Audiobook</span>
+          <h3>Siyahi — सियाही</h3>
+          <p>107 verses in Hindi, Marathi, and English arranged as a digital book, searchable archive, and a 57-minute cover-to-cover native-voice audiobook.</p>
+          <div class="bento-footer">
+            <span class="bento-meta">107 poems · 3 languages · 57-min audio</span>
+            <span>Open Siyahi ↗</span>
+          </div>
         </a>
-        <a class="project-card" href="research.html#cesium">
-          <span class="tag">Cesium</span>
-          <h3>Quadrupole cooling and background-free imaging</h3>
-          <p>685 nm electric-quadrupole excitation with vortex light and 852 nm cascade fluorescence for single Cs atoms.</p>
+
+        <a class="bento-card span-5" href="https://saumitraphatak.github.io/curious-writings/" target="_blank" rel="noopener" data-hover-world="desk">
+          <span class="tag">Essays, Memoir &amp; Audio</span>
+          <h3>Curious Writings</h3>
+          <p>13 personal essays and a full memoir book on moving from India to the US for a Ph.D. — with listen-along audio narration for every essay and chapter.</p>
+          <div class="bento-footer">
+            <span class="bento-meta">Essays + Book · Author-voice audio</span>
+            <span>Open Curious Writings ↗</span>
+          </div>
         </a>
+
+        <a class="bento-card span-7" href="https://saumitraphatak.github.io/realworld-academy/" target="_blank" rel="noopener" data-hover-world="lab">
+          <span class="tag">Open Education</span>
+          <h3>RealWorld Academy</h3>
+          <p>A free, zero-clutter educational platform covering 11 essential life-skill tracks that school usually skips — personal finance, psychology, philosophy, science, history, geography, health, meditation, puzzles, books, and home skills.</p>
+          <div class="bento-footer">
+            <span class="bento-meta">11 tracks · Free &amp; open</span>
+            <span>Open RealWorld Academy ↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section reveal" id="journey">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Chapter III · The Arc</p>
+          <h2>Milestones along the way</h2>
+        </div>
+        <a class="button" href="cv.html">Full CV</a>
+      </div>
+
+      <div class="journey-track">
+        <div class="journey-node">
+          <span class="journey-year">Jul 2026</span>
+          <p><strong>Defended Physics Ph.D.</strong> at Purdue University — <em>Cooling Lithium and Cesium Single Atoms in Optical Tweezers</em> (published on Purdue Hammer).</p>
+        </div>
+        <div class="journey-node">
+          <span class="journey-year">2025</span>
+          <p>Co-first author on <strong>Narrow-Line Electric Quadrupole Cooling and Background-Free Imaging of a Single Cs Atom</strong> in <em>Physical Review A</em>.</p>
+        </div>
+        <div class="journey-node">
+          <span class="journey-year">2024</span>
+          <p>Awarded Purdue's <strong>Bilsland Dissertation Fellowship</strong> and published <strong>Generalized theory for optical cooling of a trapped atom with spin</strong> in <em>Physical Review A</em>.</p>
+        </div>
+        <div class="journey-node">
+          <span class="journey-year">2023</span>
+          <p>Published <strong>Imaging a ⁶Li Atom in an Optical Tweezer 2000 Times with Λ-Enhanced Gray Molasses</strong> in <em>Physical Review Letters</em>, and taught an 8-lecture AMO mini-course for University of Mumbai M.Sc. students.</p>
+        </div>
+        <div class="journey-node">
+          <span class="journey-year">2019–21</span>
+          <p class="journey-desc">Junior Research Fellow at <strong>Tata Institute of Fundamental Research (TIFR), Mumbai</strong> — molecular-collision electron spectroscopy and reaction-microscope simulations — following M.Sc. (Silver Medalist, Mumbai University) and B.Sc. (Gold Medalist, Ruia College).</p>
+        </div>
       </div>
     </section>
 
     <section class="section split-panel reveal">
       <div>
-        <p class="eyebrow">Research philosophy</p>
-        <h2>Fundamental AMO physics, engineered toward useful quantum hardware.</h2>
+        <p class="eyebrow">Chapter IV · Why I Build</p>
+        <h2>Fundamental physics, engineered toward <span class="serif-italic">useful hardware and clear human stories.</span></h2>
       </div>
       <div class="prose">
-        <p>My goal is two-fold: advance basic science by arranging polar molecules in reconfigurable lattices, and refine the building blocks that fault-tolerant quantum processors will need in the coming decade. That means improving cooling protocols, making molecule assembly repeatable, and translating every gain in coherence into hardware that future quantum-software teams can actually program.</p>
-        <p>The next step is to coax one Li atom to bind with one Cs atom and create a ground-state LiCs molecule. LiCs has a permanent dipole moment of roughly 5.5 Debye, among the largest of any ground-state bialkali molecule, making it a compelling platform for dipolar many-body physics and quantum information.</p>
-      </div>
-    </section>
-
-    <section class="section reveal">
-      <div class="section-head">
-        <p class="eyebrow">Beyond the lab</p>
-        <h2>Tools, teaching, writing, and projects</h2>
-      </div>
-      <div class="card-grid three">
-        <a class="info-card" href="https://amotoolkit.com" target="_blank" rel="noopener">
-          <h3>AMO Toolkit</h3>
-          <p>14 interactive calculators, atom references, laser-cooling guides, and neutral-atom quantum-computing explainers.</p>
-        </a>
-        <a class="info-card" href="teaching.html">
-          <h3>Teaching &amp; talks</h3>
-          <p>Modern physics labs, AMO lecture series, and recorded talks on lithium and cesium single-atom experiments.</p>
-        </a>
-        <a class="info-card" href="writing.html">
-          <h3>Writing</h3>
-          <p>12 personal essays about arriving in the U.S., graduate school, travel, language, and becoming a physicist abroad.</p>
-        </a>
-        <a class="info-card" href="poetry.html">
-          <h3>Poetry</h3>
-          <p>108 original poems in Hindi, Marathi, and English — from the Siyahi collection.</p>
-        </a>
-        <a class="info-card" href="projects.html">
-          <h3>Projects</h3>
-          <p>Four open-source web projects: AMO Toolkit, Siyahi, Curious Writings, and RealWorld Academy.</p>
-        </a>
-        <a class="info-card" href="contact.html">
-          <h3>CV &amp; contact</h3>
-          <p>Download the current CV, find research profiles, or get in touch about AMO physics, tools, and collaborations.</p>
-        </a>
+        <p>In the lab, my goal is two-fold: advance basic science by arranging polar molecules in reconfigurable lattices, and refine the cooling and control building blocks that fault-tolerant quantum processors need. Ground-state LiCs carries a permanent dipole moment of roughly 5.5 Debye — among the largest of any bialkali molecule — making it an extraordinary platform for dipolar many-body physics.</p>
+        <p>Outside the lab, the same instinct applies: build from scratch, strip away unnecessary complexity, and leave behind tools, lectures, essays, and poems that someone else can actually use or feel. Away from the keyboard, you'll find me chasing a 2000 rating on Chess.com, playing weekend soccer or cricket, or drawing on seven years of regional kho-kho training.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="contact.html">Get in touch</a>
+          <a class="button" href="teaching.html">Teaching &amp; talks</a>
+          <a class="button" href="assets/Saumitra_Phatak_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <span>© <span data-year></span> Saumitra Phatak</span>
-    <span><a href="contact.html">Contact</a> · <a href="https://amotoolkit.com" target="_blank" rel="noopener">AMO Toolkit</a> · <a href="https://github.com/saumitraphatak" target="_blank" rel="noopener">GitHub</a></span>
+  <footer class="site-footer footer-hub">
+    <div class="footer-row">
+      <p>© <span data-year></span> Saumitra Phatak</p>
+      <nav class="footer-links" aria-label="Direct profile links">
+        <a href="assets/Saumitra_Phatak_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=sFSr0coAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/saumitra-phatak" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/saumitraphatak" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:phataks@purdue.edu">Email</a>
+        <a href="https://www.instagram.com/curious_poem/" target="_blank" rel="noopener">@curious_poem</a>
+      </nav>
+    </div>
+    <div class="footer-row footer-row-secondary">
+      <span class="footer-label">Ecosystem</span>
+      <nav class="footer-links" aria-label="Sibling projects">
+        <a href="https://amotoolkit.com" target="_blank" rel="noopener">AMO Toolkit ↗</a>
+        <a href="https://saumitraphatak.github.io/siyahi-poetry/" target="_blank" rel="noopener">Siyahi ↗</a>
+        <a href="https://saumitraphatak.github.io/curious-writings/" target="_blank" rel="noopener">Curious Writings ↗</a>
+        <a href="https://saumitraphatak.github.io/realworld-academy/" target="_blank" rel="noopener">RealWorld Academy ↗</a>
+        <a href="poetry.html">Poetry</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </footer>
-  <script src="js/main.js?v=20260908"></script>
+  <script src="js/studio-3d.js?v=20261214"></script>
+  <script src="js/main.js?v=20261214"></script>
+  <script>
+    (function(){var el=document.querySelector("[data-roles]");if(!el)return;
+      if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+      var items=(el.getAttribute("data-roles")||"").split("|");if(items.length<2)return;var i=0;
+      setInterval(function(){el.classList.add("role-out");setTimeout(function(){i=(i+1)%items.length;el.textContent=items[i];el.classList.remove("role-out");},280);},2800);
+    })();
+  </script>
 </body>
 </html>
